@@ -12,4 +12,4 @@ jobs:
       - name: Build
         run: javac Hello.java
       - name: Test
-        run: java Hello | grep "Hello gatoREI"
+        run: java Hello | grep -x "Hello gatoREI, I am farigato"
